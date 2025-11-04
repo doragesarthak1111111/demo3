@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile - SocialConnect</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="navbar-logo">
+                <a href="index.html">SocialConnect</a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="profile.html" class="active">Profile</a></li>
+                <li><a href="messages.html">Messages</a></li>
+                <li><button class="logout-btn" onclick="logout()">Logout</button></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Container -->
+    <div class="container">
+        <main class="profile-page">
+            <!-- Profile Header -->
+            <div class="profile-header">
+                <div class="cover-photo" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);"></div>
+                <div class="profile-info">
+                    <img src="https://via.placeholder.com/120" alt="Profile Picture" class="profile-pic">
+                    <div class="profile-details">
+                        <h1>John Doe</h1>
+                        <p class="bio">Web Designer | Front-end Developer | Tech Enthusiast</p>
+                        <p class="joined">Joined March 2024</p>
+                    </div>
+                    <button class="edit-profile-btn" onclick="editProfile()">Edit Profile</button>
+                </div>
+            </div>
+
+            <!-- Profile Stats -->
+            <div class="profile-stats">
+                <div class="stat">
+                    <h3>245</h3>
+                    <p>Friends</p>
+                </div>
+                <div class="stat">
+                    <h3>1.2K</h3>
+                    <p>Posts</p>
+                </div>
+         

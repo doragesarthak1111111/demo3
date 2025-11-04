@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Messages - SocialConnect</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="navbar-logo">
+                <a href="index.html">SocialConnect</a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="profile.html">Profile</a></li>
+                <li><a href="messages.html" class="active">Messages</a></li>
+                <li><button class="logout-btn" onclick="logout()">Logout</button></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Container -->
+    <div class="container messages-container">
+        <!-- Conversations List -->
+        <aside class="conversations-list">
+            <div class="search-box">
+                <input type="text" placeholder="Search conversations...">
+            </div>
+            <div class="conversations">
+                <div class="conversation active" onclick="openConversation(this, 'Sarah')">
+                    <img src="https://via.placeholder.com/40" alt="User" class="avatar">
+                    <div class="conversation-info">
+                        <h4>Sarah Johnson</h4>
+                        <p>That sounds great! When are you...</p>
+                    </div>
+                    <span class="time">2:30 PM</span>
+                </div>
+                <div class="conversation" onclick="openConversation(this, 'Mike')">
+                    <img src="https://via.placeholder.com/40" alt="User" class="avatar">
+                    <div class="conversation-info">
+                        <h4>Mike Chen</h4>
+                        <p>Did you see the new project?</p>
+                    </div>
+                    <span class="time">1:15 PM</span>
+         

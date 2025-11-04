@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Social Connect - Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="navbar-logo">
+                <a href="index.html">SocialConnect</a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="profile.html">Profile</a></li>
+                <li><a href="messages.html">Messages</a></li>
+                <li><button class="logout-btn" onclick="logout()">Logout</button></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Container -->
+    <div class="container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="user-info">
+                <img src="https://via.placeholder.com/40" alt="User Avatar" class="avatar-small">
+                <p>John Doe</p>
+            </div>
+            <div class="trending">
+                <h3>Trending</h3>
+                <ul>
+                    <li>#WebDesign</li>
+                    <li>#JavaScript</li>
+                    <li>#FrontEnd</li>
+                </ul>
+            </div>
+        </aside>
+
+        <!-- Main Feed -->
+        <main class="feed">
+            <!-- Create Post -->
+            <div class="create-post">
+                <input type="text" placeholder="What's on your mind?" class="post-input" onclick="openPostModal()">
+                <div class="post-actions">
+                    <button onclick="openPostModal()">Photo</button>
+                    <button onclick="openPostModal()">Post</button>
+                </div>
+            </div>
+
+            <!-- Posts Feed -->
+            <div class="posts">
+                <div class="post">
+                    <div class="post-header">
+                  
